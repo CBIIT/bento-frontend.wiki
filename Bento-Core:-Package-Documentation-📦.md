@@ -19,3 +19,5 @@
 * Widgets: [Documentation](https://github.com/CBIIT/bento-frontend/tree/master/packages/widgets)
 
 These packages provide various functionalities that can be utilized to create powerful 🚀 and Modular 🧩 applications using Bento-Core. For detailed information on each package, refer to the corresponding documentation links.
+
+(Bento-RI: 4.0.0, Bento-core: 1.0.0) 
