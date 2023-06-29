@@ -1,6 +1,4 @@
-# Bento-Core: Package Documentation
-
-**Bento-Core offers a range of packages that enhance front-end development. Here's the documentation for each package:**
+## Bento-Core offers a range of packages that enhance front-end development. Here's the documentation for each package:
 
 * Create-bento-app: [Documentation](https://github.com/CBIIT/bento-frontend/tree/master/packages/create-bento-app)
 
@@ -20,4 +18,4 @@
 
 * Widgets: [Documentation](https://github.com/CBIIT/bento-frontend/tree/master/packages/widgets)
 
-These packages provide various functionalities that can be utilized to create powerful and feature-rich applications using Bento-Core. For detailed information on each package, refer to the corresponding documentation links.
+These packages provide various functionalities that can be utilized to create powerful 🚀 and Modular 🧩 applications using Bento-Core. For detailed information on each package, refer to the corresponding documentation links.
