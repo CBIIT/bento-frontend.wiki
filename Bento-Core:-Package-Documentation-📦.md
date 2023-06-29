@@ -1,4 +1,4 @@
-## Bento-Core offers a range of packages that enhance front-end development. Here's the documentation for each package:
+**Bento-Core offers a range of packages that enhance front-end development. Here's the documentation for each package:**
 
 * Create-bento-app: [Documentation](https://github.com/CBIIT/bento-frontend/tree/master/packages/create-bento-app)
 
